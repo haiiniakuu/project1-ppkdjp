@@ -9,43 +9,51 @@
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
     <style>
-        .me-170{
-            margin-right: 170px!important;
+        .me-170 {
+            margin-right: 170px !important;
         }
-        .navbar-nav .nav-link{
+
+        .navbar-nav .nav-link {
             font-weight: 500;
             border-bottom: 3px solid transparent;
             transition: all 0.3 ease;
             padding-bottom: 4px;
         }
-        .navbar-nav .nav-link.active{
+
+        .navbar-nav .nav-link.active {
             color: black;
             border-bottom: 4px solid black;
         }
-        .navbar-nav .nav-link:hover{
+
+        .navbar-nav .nav-link:hover {
             color: black;
             border-bottom: 4px solid black;
         }
-        .menu{
+
+        .menu {
             padding: 10px 0;
         }
-        .hero-img img{
-            border-radius: 50px;    
+
+        .hero-img img {
+            border-radius: 50px;
         }
-        .hero-section{
+
+        .hero-section {
             background-size: cover;
             background-position: center;
             padding: 14rem 0;
             border-radius: 15px;
             margin: 3rem 0;
-            background-image: url("aset/b.png");
+            background-image: url("aset/1.png");
         }
-        .hero-section .hero-title{
-            font-size: 2.5rem ;
+
+        .hero-section .hero-title {
+            font-size: 2.5rem;
             font-weight: bold;
             margin-bottom: 32px;
         }
-        .hero-section .search-box{
+
+        .hero-section .search-box {
             background-color: white;
             border: 1px solid;
             border-radius: 25px;
@@ -53,13 +61,15 @@
             display: flex;
             align-items: center;
         }
-        .hero-section .search-box input{
+
+        .hero-section .search-box input {
             border: none;
             outline: none;
             width: 100%;
             margin-left: 10px;
         }
-        .card-space{
+
+        .card-space {
             border-radius: 15px;
             overflow: hidden;
             box-shadow: 0 4px 6px pink;
@@ -67,57 +77,138 @@
             position: relative;
             height: 250px;
         }
-        .card-space img{
+
+        .card-space img {
             width: 100%;
             height: 100%;
             object-fit: cover;
         }
-        .card-overlay{
+
+        .card-overlay {
             position: absolute;
             bottom: 0;
             left: 0;
             right: 0;
             padding: 1rem;
-            background-color: linear-gradient(transparent, rgb(0, 0, 0, 0, 7));
+            background-color: rgb(40, 40, 40, 0.7);
             color: white;
         }
 
+        .services-section button {
+            border: 1px solid;
+            border-radius: 25px;
+            align-items: center;
+            padding: 5px 30px;
+        }
+
+        .feature-box {
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .benefit-card {
+            background-color: #282828;
+            border-radius: 15px;
+            color: white;
+            padding: 2rem;
+            margin-bottom: 1rem;
+            min-height: 180px;
+        }
+
+        .benefit-card h3 {
+            font-weight: bold;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .benefit-card.light {
+            background-color: #737373;
+        }
+
+        .icon-wrapper {
+            min-width: 50px;
+            min-height: 50px;
+            flex-shrink: 0;
+            text-align: center;
+            font-size: 2rem;
+        }
+
+        footer {
+            background-color: #616750;
+            color: white;
+            padding: 3rem 0 1rem;
+        }
+
+        footer p {
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        footer a:hover {
+            color: #00d9a5;
+        }
+
+        .service-card {
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+
+        .service-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
     </style>
 </head>
 
 <body>
     <div class="wrapper bg-white">
         <div class="menu mb-3">
-                <div class="container">
-                    <nav class="navbar navbar-expand-lg">
-                        <div class="container-fluid">
-                            <a class="navbar-brand me-5 me-170" href="#">
-                                <img src="aset/a.png" width="200px" alt="">
-                            </a> 
-                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                                aria-expanded="false" aria-label="Toggle navigation">
-                                <span class="navbar-toggler-icon"></span>
-                            </button>
-                            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                                <ul class="navbar-nav w-100 d-flex justify-content-between gap-5">
-                                    <li class="nav-item">
-                                        <a class="nav-link active" aria-current="page" href="#">Homepage</a>
-                                    </li>
-                                    <li class="nav-item">
-                                        <a class="nav-link" href="#">Services</a>
-                                    </li>
-                                    <li class="nav-item">
-                                        <a class="nav-link" href="#">Contact</a>
-                                    </li>
-                                    <li class="nav-item">
-                                        <a class="nav-link" href="#">Articles</a>
-                                    </li>
-                                </ul>
-                            </div>
+            <div class="container">
+                <nav class="navbar navbar-expand-lg">
+                    <div class="container-fluid">
+                        <a class="navbar-brand me-5 me-170" href="#">
+                            <img src="aset/a.png" width="200px" alt="">
+                        </a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                            <ul class="navbar-nav w-100 d-flex justify-content-between gap-5">
+                                <li class="nav-item">
+                                    <a class="nav-link active" aria-current="page" href="#">Homepage</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Services</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Contact</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Articles</a>
+                                </li>
+                            </ul>
                         </div>
-                    </nav>
-                </div>
+                    </div>
+                </nav>
+            </div>
         </div>
 
 
@@ -125,7 +216,7 @@
             <div class="hero-section">
                 <div class="row">
                     <div class="col-12 ps-5">
-                        <h2 class="hero.title">SuitableSpace <br>Smart Space For Growing Business </h2>
+                        <h2 class="hero-title">SuitableSpace <br>Smart Space For Growing Business </h2>
                     </div>
                     <div class="col-3 ps-5">
                         <div class="search-box">
@@ -153,21 +244,321 @@
                                 <div class="d-flex justify-content-between align-items-end">
                                     <div class="d-flex flex-column gap-2">
                                         <button class="btn btn-light btn-sm">Details</button>
-                                        <button class="btn btn-success btn-sm">Contact Us <i class="bi bi-whatsapp"></i></button>
+                                        <button class="btn btn-success btn-sm">Contact Us <i
+                                                class="bi bi-whatsapp"></i></button>
                                     </div>
                                     <div class="price-tag">Rp. 500.000/bln</div>
                                 </div>
                             </div>
                         </div>
                     </div>
+
+                    <div class="col-lg-6">
+                        <div class="row">
+                            <div class="col-md-6">
+
+                                <div class="card-space">
+                                    <img src="aset/c.png" alt="">
+
+                                    <div class="card-overlay">
+                                        <h5>Ruang Office 8 Orang</h5>
+
+                                        <div class="d-flex justify-content-between align-items-end">
+                                            <div class="d-flex flex-column gap-2">
+                                                <button class="btn btn-light btn-sm">Details</button>
+                                                <button class="btn btn-success btn-sm">Contact Us <i
+                                                        class="bi bi-whatsapp"></i></button>
+                                            </div>
+                                            <div class="price-tag">Rp. 500.000/bln</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="col-md-6">
+
+                                <div class="card-space">
+                                    <img src="aset/c.png" alt="">
+
+                                    <div class="card-overlay">
+                                        <h5>Ruang Office 10 Orang</h5>
+
+                                        <div class="d-flex justify-content-between align-items-end">
+                                            <div class="d-flex flex-column gap-2">
+                                                <button class="btn btn-light btn-sm">Details</button>
+                                                <button class="btn btn-success btn-sm">Contact Us <i
+                                                        class="bi bi-whatsapp"></i></button>
+                                            </div>
+                                            <div class="price-tag">Rp. 500.000/bln</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6">
+
+                                <div class="card-space">
+                                    <img src="aset/c.png" alt="">
+
+                                    <div class="card-overlay">
+                                        <h5>Ruang Office 3 Orang</h5>
+
+                                        <div class="d-flex justify-content-between align-items-end">
+                                            <div class="d-flex flex-column gap-2">
+                                                <button class="btn btn-light btn-sm">Details</button>
+                                                <button class="btn btn-success btn-sm">Contact Us <i
+                                                        class="bi bi-whatsapp"></i></button>
+                                            </div>
+                                            <div class="price-tag">Rp. 500.000/bln</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="col-md-6">
+
+                                <div class="card-space">
+                                    <img src="aset/c.png" alt="">
+
+                                    <div class="card-overlay">
+                                        <h5>Ruang Office 12 Orang</h5>
+
+                                        <div class="d-flex justify-content-between align-items-end">
+                                            <div class="d-flex flex-column gap-2">
+                                                <button class="btn btn-light btn-sm">Details</button>
+                                                <button class="btn btn-success btn-sm">Contact Us <i
+                                                        class="bi bi-whatsapp"></i></button>
+                                            </div>
+                                            <div class="price-tag">Rp. 500.000/bln</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="facility-section">
+                <h2>Fasilitas SuitableSpace</h2>
+                <div class="row">
+                    <div class="col-lg-3 col-md-4">
+                        <div class="feature-box">
+                            <div class="feature-icon">
+                                <i class="bi bi-wifi"></i>
+                            </div>
+                            <h6>Internet & Wifi</h6>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4">
+                        <div class="feature-box">
+                            <div class="feature-icon">
+                                <i class="bi bi-cup-hot"></i>
+                            </div>
+                            <h6>FREE Coffe & Tea</h6>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4">
+                        <div class="feature-box">
+                            <div class="feature-icon">
+                                <i class="bi bi-camera-video"></i>
+                            </div>
+                            <h6>CCTV & Security</h6>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4">
+                        <div class="feature-box">
+                            <div class="feature-icon">
+                                <i class="bi bi-droplet"></i>
+                            </div>
+                            <h6>Daily Cleaning</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="benefit-section">
+                <h2 class="section-title fw-bold text-center mt-5">Keuntungan Sewa Kantor di SuitableSpace</h2>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="benefit-card d-flex align-items-start gap-3">
+                            <div class="icon-wrapper text-white">
+                                <i class="bi bi-briefcase-fill"></i>
+                            </div>
+                            <div>
+                                <h3>Profesional</h3>
+                                <p>menciptakan sebuah sistem yang mampu membuat entrepreneur menjalankan bisnisnya
+                                    dengan lebih efisien. Anda bisa mengecek surat masuk seperti dokumen, surat, parcel,
+                                    paket secara online, memeriksa panggilan.</p>
+                            </div>
+                        </div>
+                        <div class="benefit-card d-flex align-items-start gap-3 light">
+                            <div class="icon-wrapper text-white">
+                                <i class="bi bi-"></i>
+                            </div>
+                            <div>
+                                <h3>Lokasi Strategis</h3>
+                                <p>menciptakan sebuah sistem yang mampu membuat entrepreneur menjalankan bisnisnya
+                                    dengan lebih efisien. Anda
+                                    bisa mengecek surat masuk seperti dokumen, surat, parcel, paket secara online,
+                                    memeriksa panggilan.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="benefit-card d-flex align-items-start gap-3 light">
+                            <div class="icon-wrapper text-white">
+                                <i class="bi bi-person-arms-up"></i>
+                            </div>
+                            <div>
+                                <h3>Lebih Hemat</h3>
+                                <p>menciptakan sebuah sistem yang mampu membuat entrepreneur menjalankan bisnisnya
+                                    dengan lebih efisien. Anda
+                                    bisa mengecek surat masuk seperti dokumen, surat, parcel, paket secara online,
+                                    memeriksa panggilan.</p>
+                            </div>
+                        </div>
+                        <div class="benefit-card d-flex align-items-start gap-3 light">
+                            <div class="icon-wrapper text-white">
+                                <i class="bi bi-"></i>
+                            </div>
+                            <div>
+                                <h3>Urus Legalitas</h3>
+                                <p>menciptakan sebuah sistem yang mampu membuat entrepreneur menjalankan bisnisnya
+                                    dengan lebih efisien. Anda
+                                    bisa mengecek surat masuk seperti dokumen, surat, parcel, paket secara online,
+                                    memeriksa panggilan.</p>
+                            </div>
+                        </div>
+                    </div>
+
                 </div>
             </div>
         </div>
+
+        <div class="gallery-section">
+            <h2 class="section-title text-center mb-4 mt-5">Galeri Serviced SuitableSpace</h2>
+            <div id="carouselExample" class="carousel slide" data-bs-slide="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-sm-3 col-6">
+                                <div class="service-card">
+                                    <img src="aset/7.png" class="d-block w-100 img-fluid rounded" alt="...">
+                                    <h6 class="mt-2">Lobby</h6>
+                                </div>
+                            </div>
+                            <div class="col-sm-3 col-6">
+                                <div class="service-card">
+                                    <img src="aset/7.png" class="d-block w-100 img-fluid rounded" alt="...">
+                                    <h6 class="mt-2">Lobby</h6>
+                                </div>
+                            </div>
+                            <div class="col-sm-3 col-6">
+                                <div class="service-card">
+                                    <img src="aset/7.png" class="d-block w-100 img-fluid rounded" alt="...">
+                                    <h6 class="mt-2">Lobby</h6>
+                                </div>
+                            </div>
+                            <div class="col-sm-3 col-6">
+                                <div class="service-card">
+                                    <img src="aset/7.png" class="d-block w-100 img-fluid rounded" alt="...">
+                                    <h6 class="mt-2">Lobby</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item ">
+                        <div class="row justify-content-center">
+                            <div class="col-sm-3 col-6">
+                                <div class="service-card">
+                                    <img src="aset/7.png" class="d-block w-100 img-fluid rounded" alt="...">
+                                    <h6 class="mt-2">Lobby</h6>
+                                </div>
+                            </div>
+                            <div class="col-sm-3 col-6">
+                                <div class="service-card">
+                                    <img src="aset/7.png" class="d-block w-100 img-fluid rounded" alt="...">
+                                    <h6 class="mt-2">Lobby</h6>
+                                </div>
+                            </div>
+                            <div class="col-sm-3 col-6">
+                                <div class="service-card">
+                                    <img src="aset/7.png" class="d-block w-100 img-fluid rounded" alt="...">
+                                    <h6 class="mt-2">Lobby</h6>
+                                </div>
+                            </div>
+                            <div class="col-sm-3 col-6">
+                                <div class="service-card">
+                                    <img src="aset/7.png" class="d-block w-100 img-fluid rounded" alt="...">
+                                    <h6 class="mt-2">Lobby</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExample"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+
+        <footer>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <p>Layanan</p>
+                        <a href="">Virtual Office</a>
+                        <a href="">Sewa Kantor</a>
+                        <a href="">Ruang Meeting</a>
+                        <a href="">Ruang Acara</a>
+                        <a href="">Studio Podcast</a>
+                        <a href="">Layanan Lainnya</a>
+                    </div>
+                    <div class="col-md-3">
+                        <p>Menu</p>
+                        <a href="">FAQ</a>
+                        <a href="">Kebijakan Pribadi</a>
+                        <a href="">S & K</a>
+                        <a href="">Karir</a>
+                        <a href="">Promo</a>
+                        <a href="">Check Agreement</a>
+                    </div>
+                    <div class="col-md-3">
+                        <p>Lainnya</p>
+                        <a href="">Beranda</a>
+                        <a href="">Tentang Kami </a>
+                        <a href="">Lokasi</a>
+                        <a href="">Galeri</a>
+                        <a href="">Blog</a>
+                        <a href="">Kontak Kami</a>
+                    </div>
+                    <div class="col-md-3">
+                        <p>Kantor Kami</p>
+                        <a>Cinere Terrace Suite Blok JC 1,Jl</a>
+                        <a>Carita, Pangkalan Jati,Kec.Cinere,</a>
+                        <a>Kota Depok, Jawa Barat 16514</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
     </div>
-        
+
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
-        </script>
+    </script>
 </body>
+
 </html>
