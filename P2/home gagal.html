@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0px;
+            margin-top: 20px;
+        }
+        a{
+            text-decoration: none;
+        }
+        .brand{
+            background-color: aqua;
+            text-align: center;
+            padding: 10px 0px;
+            gap: 12px;
+        }
+        .brand a:hover {
+            color: white;
+        }
+        .wrap{
+            max-width: 80%;
+            margin: 0 auto;
+        }
+        .wrap2{
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .profile-head{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .wrap h1{
+            text-align: center;
+            font-size: 20px; 
+        }
+        .content {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;     
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .box {
+            border: 2px solid #000;
+            padding: 15px;
+            width: 20%;
+            min-width: 250px;
+        }
+
+        .box h3 {
+            text-align: center;
+        }
+        footer {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .tot{
+            max-width: 900px;
+            margin: auto;
+            border: 2px solid #000;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 5px 5px 0 #000;
+        }
+        /* Default sembunyikan menu saat mobile */
+@media (max-width:700px) {
+    .wrap {
+        display: none;
+        flex-direction: column;
+        background-color: aquamarine;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        padding: 20px 0;
+        box-shadow: 0 4px 10px black;
+    }
+
+    .wrap.show {
+        display: flex;
+    }
+
+    .burger {
+        display: block;
+        padding: 10px;
+        background-color: #333;
+        color: white;
+        font-size: 20px;
+        cursor: pointer;
+    }
+}
+
+        /* .burger{
+            cursor: pointer;
+        }
+        @media (max-width:700px) {
+            .wrap{
+                display: none;
+                flex-direction: column;
+                background-color: aquamarine;
+                position: absolute;
+                top: 60px;
+                left: 0;
+                width: 100%;
+                padding: 20px 0;
+                box-shadow: 0 4px 10px black;
+            }
+            .burger .show{
+                display: flex;
+            }
+            .buerger a{
+                padding: 10px 20px;
+                font-size: 10px;
+                border-bottom: 10px solid black;
+            }
+            .burger{
+                display: block;
+            }
+        } */
+    </style>
+</head>
+<body>
+
+        <div class="wrap">
+            <nav id="menu-burger">
+                <div class="burger" onclick="tooglemenu()">☰</div>
+                <a href="index.html">Home </a> |
+                <a href="">Download CV</a> |
+                <a href="contact.html">Contact</a> |
+                <a href="about.html">About Me</a> |
+            </nav>
+            <hr>
+        
+            <div class="profile-head">
+                <img src="" width="150" alt="">
+                <h1>Adelyn Wijaya</h1>
+                <h3>captain</h3>
+            </div>
+            <hr>
+        
+            <div class="wrap2">
+                <h1>Overview</h1>
+                <h3>Hi, saya adalah web developer. saat ini sedang belajar HTML</h3><br><br>
+        
+                <div class="content">
+                    <div class="box">
+                        <h3>Skill</h3>
+                        <hr>
+                        <ul>
+                            <li>HTML (Expert)</li>
+                            <li>CSS (Beginner)</li>
+                            <li>JavaScript (Beginner)</li>
+                        </ul>
+                    </div>
+        
+                    <div class="box">
+                        <h3>Pengalaman</h3>
+                        <hr>
+                        <ul>
+                            <li>Pernah bekerja di sono</li>
+                            <li>Menjadi leader di komunitas</li>
+                            <li>Kontributor open source</li>
+                        </ul>
+                    </div>
+                </div><br><br><br>
+            </div>
+            <hr>
+        </div>
+        <footer>
+            <p>Copyright © 2025 @ Aryoseptu.</p>
+        </footer>
+    </div>
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('menu-burger');
+            menu.classList.toggle('show');
+        }
+    </script>
+
+    <!-- <script>
+        function tooglemenu() {
+            document.getElementById('menu-burger') 
+            classList.toogle('show')
+        }
+    </script> -->
+</body>
+</html>    

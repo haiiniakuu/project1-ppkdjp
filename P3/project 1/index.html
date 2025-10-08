@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        .me-170{
+            margin-right: 170px!important;
+        }
+        .navbar-nav .nav-link{
+            font-weight: 500;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3 ease;
+            padding-bottom: 4px;
+        }
+        .navbar-nav .nav-link.active{
+            color: black;
+            border-bottom: 4px solid black;
+        }
+        .navbar-nav .nav-link:hover{
+            color: black;
+            border-bottom: 4px solid black;
+        }
+        .menu{
+            padding: 10px 0;
+        }
+        .hero-img img{
+            border-radius: 50px;    
+        }
+        .hero-section{
+            background-size: cover;
+            background-position: center;
+            padding: 14rem 0;
+            border-radius: 15px;
+            margin: 3rem 0;
+            background-image: url("aset/b.png");
+        }
+        .hero-section .hero-title{
+            font-size: 2.5rem ;
+            font-weight: bold;
+            margin-bottom: 32px;
+        }
+        .hero-section .search-box{
+            background-color: white;
+            border: 1px solid;
+            border-radius: 25px;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+        }
+        .hero-section .search-box input{
+            border: none;
+            outline: none;
+            width: 100%;
+            margin-left: 10px;
+        }
+        .card-space{
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px pink;
+            margin-bottom: 2rem;
+            position: relative;
+            height: 250px;
+        }
+        .card-space img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .card-overlay{
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 1rem;
+            background-color: linear-gradient(transparent, rgb(0, 0, 0, 0, 7));
+            color: white;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="wrapper bg-white">
+        <div class="menu mb-3">
+                <div class="container">
+                    <nav class="navbar navbar-expand-lg">
+                        <div class="container-fluid">
+                            <a class="navbar-brand me-5 me-170" href="#">
+                                <img src="aset/a.png" width="200px" alt="">
+                            </a> 
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                                aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                                <ul class="navbar-nav w-100 d-flex justify-content-between gap-5">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" aria-current="page" href="#">Homepage</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="#">Services</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="#">Contact</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="#">Articles</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+        </div>
+
+
+        <div class="container">
+            <div class="hero-section">
+                <div class="row">
+                    <div class="col-12 ps-5">
+                        <h2 class="hero.title">SuitableSpace <br>Smart Space For Growing Business </h2>
+                    </div>
+                    <div class="col-3 ps-5">
+                        <div class="search-box">
+                            <i class="bi bi-search"></i>
+                            <input type="text" placeholder="cari ruangan">
+                        </div>
+                        <div class="search-box mt-3">
+                            <i class="bi bi-whatsapp"></i>
+                            <input type="text" placeholder="hubungi kami">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="services-section">
+                <div class="row">
+                    <div class="col-sm-6">
+                        <h2 class="section.title">Rekomendasi Ruang Office Dan Meeting</h2>
+                        <div class="card-space">
+                            <img src="aset/c.png" alt="">
+
+                            <div class="card-overlay">
+                                <h5>Ruang Office 1 Orang</h5>
+
+                                <div class="d-flex justify-content-between align-items-end">
+                                    <div class="d-flex flex-column gap-2">
+                                        <button class="btn btn-light btn-sm">Details</button>
+                                        <button class="btn btn-success btn-sm">Contact Us <i class="bi bi-whatsapp"></i></button>
+                                    </div>
+                                    <div class="price-tag">Rp. 500.000/bln</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+        
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+        </script>
+</body>
+</html>
